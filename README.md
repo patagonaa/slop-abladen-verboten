@@ -1,5 +1,5 @@
 # slop-abladen-verboten
-Abwandlung des Verkehrszeichen VZ 2502: "KI-Müll und Slop abladen verboten"
+Abwandlung des Verkehrszeichen VZ 2502 "Müll und Schutt abladen verboten": "KI-Müll und Slop abladen verboten"
 
 ![Bild eines Verkehrs-Zusatzschildes mit dem Text "KI-Müll und Slop abladen verboten"](./Schild.png)
 
